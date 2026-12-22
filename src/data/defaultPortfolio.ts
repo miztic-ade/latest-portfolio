@@ -1,0 +1,428 @@
+import { PortfolioData } from '../types/portfolio';
+
+export const DEFAULT_PORTFOLIO_DATA: PortfolioData = {
+  profile: {
+    brandName: 'OBATech',
+    roleTitle: 'Full-Stack, Mobile & WordPress Developer',
+    heroHeadline: 'Reliable web & mobile apps,',
+    heroHighlight: 'built from interface to server.',
+    heroLead:
+      'I build responsive React frontends, structured Node.js backends, cross-platform mobile apps, and custom WordPress websites—backed by graphic design and virtual assistant support.',
+    availabilityText: 'Open to full-time roles and freelance projects',
+    aboutHeading: 'Full-stack, mobile, and WordPress engineering with clean execution.',
+    aboutBio:
+      'My core work is software and web development: crafting accessible frontend interfaces in React and TypeScript, architecting reliable backend APIs and databases, shipping cross-platform mobile apps, and building custom WordPress and WooCommerce sites.',
+    aboutPhilosophy:
+      'Alongside engineering, I bring hands-on experience in brand identity, print collateral, and virtual assistant operations—so every launch stays visually sharp, technically solid, and organized from first brief to handoff.',
+    location: 'Available Worldwide',
+    timezone: 'Remote · Flexible Time Zones',
+    email: 'obatech.dev@gmail.com',
+    phone: '',
+    linkedinUrl: 'https://linkedin.com',
+    behanceUrl: 'https://github.com',
+    instagramUrl: 'https://instagram.com',
+    resumeUrl: '',
+    portraitUrl: '/assets/aistudio/portrait.webp',
+    metrics: [
+      {
+        value: '25+',
+        label: 'Web & Mobile Apps',
+        context: 'React, React Native, Node.js & WordPress',
+      },
+      {
+        value: '99.9%',
+        label: 'API Reliability',
+        context: 'Tested REST endpoints & clean schemas',
+      },
+      {
+        value: '40+',
+        label: 'Brand & Print Assets',
+        context: 'Logos, flyers & event collateral',
+      },
+      {
+        value: '14 hrs',
+        label: 'Saved Weekly',
+        context: 'Executive admin & workflow support',
+      },
+    ],
+  },
+  services: [
+    {
+      id: 'svc-frontend',
+      index: '01',
+      discipline: 'dev',
+      title: 'Frontend & Full-Stack Development',
+      description:
+        'Fast, accessible single-page apps and dashboards built end-to-end with clean component architecture, responsive layouts, and predictable state.',
+      tools: ['React', 'TypeScript', 'Next.js', 'Tailwind CSS'],
+    },
+    {
+      id: 'svc-backend',
+      index: '02',
+      discipline: 'dev',
+      title: 'Backend & API Engineering',
+      description:
+        'Structured REST APIs, authentication flows, database modeling, and third-party integrations designed for security, speed, and long-term maintenance.',
+      tools: ['Node.js', 'Express', 'PostgreSQL', 'MongoDB'],
+    },
+    {
+      id: 'svc-wordpress',
+      index: '03',
+      discipline: 'dev',
+      title: 'WordPress Development',
+      description:
+        'Custom WordPress themes, WooCommerce storefronts, speed optimization, plugin integration, and intuitive editor layouts for marketing teams.',
+      tools: ['WordPress', 'PHP', 'WooCommerce', 'Elementor'],
+    },
+    {
+      id: 'svc-mobile',
+      index: '04',
+      discipline: 'dev',
+      title: 'Mobile App Development',
+      description:
+        'Cross-platform iOS and Android apps with smooth navigation, offline-ready caching, push notifications, and secure REST API syncing.',
+      tools: ['React Native', 'Flutter', 'TypeScript', 'Firebase / APIs'],
+    },
+    {
+      id: 'svc-brand',
+      index: '05',
+      discipline: 'design',
+      title: 'Brand Identity & Logo Design',
+      description:
+        'Distinctive logo marks, balanced typography pairings, color systems, and concise brand guidelines that keep every product touchpoint consistent.',
+      tools: ['Adobe Illustrator', 'Photoshop', 'Figma', 'Canva Pro'],
+    },
+    {
+      id: 'svc-print',
+      index: '06',
+      discipline: 'design',
+      title: 'Flyers, Posters & Print Collateral',
+      description:
+        'Event posters, promotional flyers, program booklets, and press-ready PDFs prepared with accurate bleed, hierarchy, and color proofing.',
+      tools: ['Adobe InDesign', 'Illustrator', 'Print Pre-press', 'PDF/X'],
+    },
+    {
+      id: 'svc-va',
+      index: '07',
+      discipline: 'va',
+      title: 'Virtual Assistant & Admin Ops',
+      description:
+        'Structured inbox triage, multi-time-zone scheduling, travel itineraries, vendor research, and audited spreadsheet reporting.',
+      tools: ['Google Workspace', 'Sheets & Excel', 'Calendly', 'Notion'],
+    },
+  ],
+  caseStudies: [
+    {
+      id: 'payledger-fullstack-portal',
+      title: 'PayLedger Client Portal',
+      client: 'PayLedger Finance',
+      industry: 'B2B SaaS & Billing',
+      discipline: 'dev',
+      categoryLabel: 'Full-Stack & Frontend Development',
+      year: '2026',
+      duration: '8 Weeks',
+      role: 'Full-Stack Developer',
+      tagline: 'Role-based React invoicing dashboard backed by a Node.js and PostgreSQL API.',
+      summary:
+        'Engineered an end-to-end client billing portal enabling small agencies to generate invoices, track payment status in real time, and export monthly reconciliation summaries.',
+      challenge:
+        'Account managers were tracking invoices across disconnected spreadsheets and email threads, causing delayed follow-ups and frequent mismatches between billed and received totals.',
+      approach: [
+        'Designed a normalized PostgreSQL schema linking organizations, invoices, line items, and audit events with strict server-side validation.',
+        'Built a responsive React and TypeScript interface featuring instant status filtering, keyboard-friendly tables, and reusable modal workflows.',
+        'Implemented secure session authentication, role-based access permissions, and automated overdue reminders through REST endpoints.',
+      ],
+      deliverables: [
+        'Responsive React + TypeScript Frontend',
+        'Node.js / Express REST API & Auth Layer',
+        'PostgreSQL Schema & Migration Scripts',
+        'CSV Export & Monthly Reconciliation View',
+      ],
+      tools: ['React', 'TypeScript', 'Node.js', 'Express', 'PostgreSQL', 'Tailwind CSS'],
+      outcomes: [
+        { value: '-58%', label: 'Time spent on weekly invoice reconciliation' },
+        { value: '1.1s', label: 'Average dashboard load on 4G connections' },
+        { value: '100%', label: 'Type-safe API contracts end-to-end' },
+      ],
+      mockupVariant: 'fullstack-app',
+      externalUrl: '',
+    },
+    {
+      id: 'swifttrack-backend-api',
+      title: 'SwiftTrack Dispatch API',
+      client: 'SwiftTrack Couriers',
+      industry: 'Logistics & Fulfillment',
+      discipline: 'dev',
+      categoryLabel: 'Backend & API Engineering',
+      year: '2026',
+      duration: '6 Weeks',
+      role: 'Backend Developer',
+      tagline: 'High-reliability Node.js dispatch service, webhook sync, and shipment status endpoints.',
+      summary:
+        'Architected a modular backend API powering courier assignment, parcel checkpoint logging, automated webhook notifications, and live customer tracking lookups.',
+      challenge:
+        'The previous monolithic script timed out during peak delivery hours and had no idempotent webhook retries, causing duplicate customer SMS alerts and lost status updates.',
+      approach: [
+        'Separated core dispatch logic into clean service modules with request validation, structured error responses, and rate limiting.',
+        'Added database indexing on tracking numbers and dispatch timestamps, bringing median lookup queries down under 45 milliseconds.',
+        'Implemented signed webhook dispatch with exponential backoff retries and an append-only event log for straightforward debugging.',
+      ],
+      deliverables: [
+        'Versioned REST API (22 Endpoints)',
+        'JWT Authentication & API Key Scoping',
+        'Idempotent Webhook Retry Queue',
+        'OpenAPI Endpoint Documentation',
+      ],
+      tools: ['Node.js', 'Express', 'PostgreSQL', 'REST APIs', 'JWT', 'Docker'],
+      outcomes: [
+        { value: '42ms', label: 'Median tracking endpoint response time' },
+        { value: '99.9%', label: 'Uptime across peak monthly dispatches' },
+        { value: '0', label: 'Duplicate webhook alerts after rollout' },
+      ],
+      mockupVariant: 'backend-api',
+      externalUrl: '',
+    },
+    {
+      id: 'harborview-wordpress-site',
+      title: 'Harborview Interiors',
+      client: 'Harborview Studio',
+      industry: 'Architecture & Retail',
+      discipline: 'dev',
+      categoryLabel: 'WordPress & WooCommerce Development',
+      year: '2025',
+      duration: '4 Weeks',
+      role: 'WordPress Developer',
+      tagline: 'Custom WordPress theme and WooCommerce catalog built for speed and easy editing.',
+      summary:
+        'Rebuilt an image-heavy interior design studio website on a lightweight custom WordPress architecture with WooCommerce showroom inquiries and structured project galleries.',
+      challenge:
+        'The studio’s old page-builder site relied on 28 bloated plugins, loaded in over six seconds on mobile, and regularly broke layouts when staff updated seasonal furniture collections.',
+      approach: [
+        'Replaced heavy templates with a clean custom theme using reusable block patterns so editors can publish case studies without risking broken layouts.',
+        'Configured WooCommerce catalog filtering, quote-request checkout, compressed WebP imagery, and disciplined caching rules.',
+        'Implemented clean semantic headings, XML sitemaps, schema markup, and automated off-site backups prior to launch.',
+      ],
+      deliverables: [
+        'Custom Lightweight WordPress Theme',
+        'WooCommerce Product & Quote Catalog',
+        'Core Web Vitals Speed Optimization',
+        'Editor Training Guide & Backup Setup',
+      ],
+      tools: ['WordPress', 'PHP', 'WooCommerce', 'HTML/CSS', 'JavaScript', 'SEO'],
+      outcomes: [
+        { value: '96', label: 'Mobile performance score after rebuild' },
+        { value: '1.8s', label: 'First contentful paint (down from 6.4s)' },
+        { value: '+44%', label: 'Increase in showroom consultation leads' },
+      ],
+      mockupVariant: 'wordpress-site',
+      externalUrl: '',
+    },
+    {
+      id: 'pulsepay-mobile-app',
+      title: 'PulsePay Expense Mobile',
+      client: 'PulsePay Labs',
+      industry: 'Fintech & Field Operations',
+      discipline: 'dev',
+      categoryLabel: 'Mobile App Development',
+      year: '2026',
+      duration: '7 Weeks',
+      role: 'Mobile App Developer',
+      tagline: 'Cross-platform iOS & Android expense tracking, receipts, and offline sync.',
+      summary:
+        'Built a lightweight mobile app allowing field teams to snap receipts, categorize daily expenses, approve payouts on the move, and sync seamlessly once back online.',
+      challenge:
+        'Remote staff frequently worked in low-connectivity areas where mobile web forms timed out, forcing teams to stockpile paper receipts until the end of the month.',
+      approach: [
+        'Engineered clean React Native navigation flows with biometric sign-in, instant local form storage, and background sync retry queues.',
+        'Optimized image compression before upload so receipt captures sync reliably over slow 3G connections without draining battery.',
+        'Connected live status notifications and role-specific approval cards to the team’s existing Node.js REST API.',
+      ],
+      deliverables: [
+        'Cross-Platform iOS & Android App Build',
+        'Offline Queue & Automatic Sync Engine',
+        'Biometric Sign-In & Push Notifications',
+        'Release Packaging & Store Asset Prep',
+      ],
+      tools: ['React Native', 'TypeScript', 'REST APIs', 'Offline Storage', 'Expo'],
+      outcomes: [
+        { value: '4.9★', label: 'Internal pilot team usability rating' },
+        { value: '-70%', label: 'Drop in lost or late field receipts' },
+        { value: '60 fps', label: 'Smooth list & tab transitions on mid-tier phones' },
+      ],
+      mockupVariant: 'mobile-app',
+      externalUrl: '',
+    },
+    {
+      id: 'kora-coffee-identity',
+      title: 'Kora Coffee Roasters',
+      client: 'Kora Coffee Roasters',
+      industry: 'Specialty Food & Beverage',
+      discipline: 'design',
+      categoryLabel: 'Brand Identity & Logo Design',
+      year: '2026',
+      duration: '4 Weeks',
+      role: 'Lead Graphic Designer',
+      tagline: 'Cohesive monogram, packaging palette, and brand guide for a retail launch.',
+      summary:
+        'Developed a grounded visual identity system for an independent specialty coffee roaster expanding from weekend pop-ups into twelve retail stockists.',
+      challenge:
+        'Kora relied on inconsistent labels created across three separate vendors. Store buyers loved the product but struggled to recognize the brand on crowded shelves alongside established roasters.',
+      approach: [
+        'Audited twelve regional specialty coffee shelves to define a calmer, higher-contrast color architecture.',
+        'Designed a geometric coffee-bean monogram paired with clean wordmark spacing that scales smoothly from 16px social avatars to wide bag stamps.',
+        'Built a concise 16-page brand guideline covering logo clear space, approved typography, packaging labels, and print vendor specs.',
+      ],
+      deliverables: [
+        'Primary Wordmark & Monogram Suite',
+        'Color System & Typography Specification',
+        'Bag Label Templates (3 Roast Origins)',
+        '16-Page Brand Guidelines PDF',
+      ],
+      tools: ['Adobe Illustrator', 'Photoshop', 'Figma', 'InDesign'],
+      outcomes: [
+        { value: '12', label: 'New retail stockists onboarded in Q1' },
+        { value: '3×', label: 'Faster label turnaround for new roasts' },
+        { value: '100%', label: 'Print-ready consistency across vendors' },
+      ],
+      mockupVariant: 'brand-identity',
+      externalUrl: '',
+    },
+    {
+      id: 'civic-design-week-print',
+      title: 'Civic Design Forum',
+      client: 'Civic Design Forum',
+      industry: 'Conferences & Cultural Events',
+      discipline: 'design',
+      categoryLabel: 'Flyers, Posters & Print Collateral',
+      year: '2026',
+      duration: '3 Weeks',
+      role: 'Graphic & Print Designer',
+      tagline: 'Poster series, promotional flyers, and schedule booklets for a 3-day summit.',
+      summary:
+        'Created a unified print and digital promotional system spanning large-format A1 street posters, handout flyers, stage signage, and a pocket program guide.',
+      challenge:
+        'The event had fourteen speakers across three venues, and prior editions suffered from dense, hard-to-scan flyers that buried dates, registration details, and venue maps.',
+      approach: [
+        'Established a disciplined Swiss-style grid so session times, venue addresses, and QR registration links land at fixed focal anchors across every format.',
+        'Produced paired light-ink and deep-navy poster variations tailored for both indoor gallery walls and bright outdoor community boards.',
+        'Prepared CMYK print-ready packages with 3mm bleed, crop marks, and verified legibility tests at arm’s length before going to press.',
+      ],
+      deliverables: [
+        'A1 & A2 Event Poster Series (4 Variants)',
+        'Double-Sided Promotional Flyers',
+        '12-Page Pocket Schedule Booklet',
+        'Social Story & Banner Adaptations',
+      ],
+      tools: ['Adobe InDesign', 'Illustrator', 'Photoshop', 'Print Pre-press'],
+      outcomes: [
+        { value: '+38%', label: 'Walk-in registrations vs. prior year' },
+        { value: '2,500', label: 'Flyers & booklets printed with zero reprints' },
+        { value: '48 hrs', label: 'Rapid update cycle for speaker changes' },
+      ],
+      mockupVariant: 'print-poster',
+      externalUrl: '',
+    },
+    {
+      id: 'northbridge-executive-ops',
+      title: 'Northbridge Advisory Group',
+      client: 'Northbridge Advisory',
+      industry: 'Management Consulting',
+      discipline: 'va',
+      categoryLabel: 'Inbox, Calendar & Travel Ops',
+      year: '2026',
+      duration: 'Ongoing · 6 Months',
+      role: 'Dedicated Virtual Assistant',
+      tagline: 'Structured inbox triage, global scheduling, and travel logistics for leadership.',
+      summary:
+        'Streamlined daily communications, multi-city client travel, and meeting preparation for a managing partner handling forty-plus weekly stakeholder threads.',
+      challenge:
+        'Critical client approvals were regularly buried under newsletters and internal CCs, while double-booked calendar blocks across three time zones slowed proposal turnaround.',
+      approach: [
+        'Implemented a four-folder inbox triage system (Action Today, Awaiting Reply, Client Files, Reference) paired with a crisp 8:30 AM daily priority brief.',
+        'Rebuilt the weekly calendar with protected deep-work blocks, buffer windows between external calls, and automated time-zone verification.',
+        'Managed end-to-end flight, hotel, ground transfer, and dinner bookings with single-page offline itinerary briefs synced ahead of every trip.',
+      ],
+      deliverables: [
+        'Daily Priority Inbox Briefs',
+        'Multi-Time-Zone Calendar Architecture',
+        'Quarterly Travel & Itinerary Packs',
+        'Client Follow-Up & Meeting Notes Tracker',
+      ],
+      tools: ['Google Workspace', 'Gmail Filters', 'Calendly', 'Notion'],
+      outcomes: [
+        { value: '14 hrs', label: 'Partner time reclaimed every week' },
+        { value: '< 4 hrs', label: 'Median reply time on priority client mail' },
+        { value: '0', label: 'Missed flights or scheduling conflicts' },
+      ],
+      mockupVariant: 'inbox-calendar',
+      externalUrl: '',
+    },
+    {
+      id: 'clearpath-research-sheets',
+      title: 'ClearPath Logistics',
+      client: 'ClearPath Logistics',
+      industry: 'Freight & Supply Chain',
+      discipline: 'va',
+      categoryLabel: 'Data Entry, Spreadsheets & Research',
+      year: '2025',
+      duration: '6 Weeks',
+      role: 'Research & Operations VA',
+      tagline: 'Audited supplier database, pricing workbook, and market comparison research.',
+      summary:
+        'Consolidated scattered vendor quotes, contact sheets, and compliance dates into a single verified spreadsheet system supporting procurement decisions.',
+      challenge:
+        'Operations relied on five outdated spreadsheets with duplicate supplier names, missing rate updates, and inconsistent currency formatting—turning routine quoting into a multi-hour bottleneck.',
+      approach: [
+        'Standardized and deduplicated 140+ vendor records, cross-checking email domains, lead times, and regional service coverage.',
+        'Structured a clean master workbook using dropdown validation, conditional renewal flags, and summary lookup tabs for instant side-by-side comparisons.',
+        'Compiled a 10-page market research brief summarizing twelve vetted alternative carriers with transparent pricing ranges and SLA notes.',
+      ],
+      deliverables: [
+        'Cleaned 140-Row Master Vendor Database',
+        'Automated Rate & Renewal Tracking Workbook',
+        'Regional Carrier Research Brief (12 Options)',
+        'Data Entry SOP & Maintenance Checklist',
+      ],
+      tools: ['Google Sheets', 'Microsoft Excel', 'Airtable', 'Web Research'],
+      outcomes: [
+        { value: '140+', label: 'Supplier records verified & standardized' },
+        { value: '99.4%', label: 'Spot-check accuracy across rate entries' },
+        { value: '-65%', label: 'Time spent preparing weekly vendor quotes' },
+      ],
+      mockupVariant: 'data-research',
+      externalUrl: '',
+    },
+  ],
+  testimonials: [
+    {
+      id: 't-1',
+      quote:
+        'OBATech rebuilt both our React client portal and the Node.js billing API underneath it. Everything shipped cleanly on schedule, and weekly reconciliation now takes less than half the time.',
+      author: 'Tunde Balogun',
+      role: 'Product Manager',
+      organization: 'PayLedger Finance',
+      discipline: 'dev',
+      outcome: '58% faster weekly invoice reconciliation',
+    },
+    {
+      id: 't-2',
+      quote:
+        'Moving our showroom off a sluggish template to a custom WordPress build cut mobile load times dramatically—and our team can finally publish new collections without breaking a page.',
+      author: 'Clara Nwosu',
+      role: 'Studio Director',
+      organization: 'Harborview Interiors',
+      discipline: 'dev',
+      outcome: '+44% increase in consultation leads',
+    },
+    {
+      id: 't-3',
+      quote:
+        'Rarely do you find a developer who can tighten up backend endpoints, design crisp print-ready brand collateral, and keep executive calendars calm in the same week.',
+      author: 'Hannah Okafor',
+      role: 'Managing Partner',
+      organization: 'Northbridge Advisory Group',
+      discipline: 'va',
+      outcome: '14 hours reclaimed weekly over 6 months',
+    },
+  ],
+};
