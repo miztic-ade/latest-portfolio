@@ -132,6 +132,8 @@ export default function App() {
                 <span aria-hidden="true">·</span>
                 <span>Graphic Design</span>
                 <span aria-hidden="true">·</span>
+                <span>Google Forms &amp; Data Cleaning</span>
+                <span aria-hidden="true">·</span>
                 <span>Virtual Assistant</span>
               </div>
             </div>

@@ -2,7 +2,7 @@ import { useCallback, useEffect, useState } from 'react';
 import { DEFAULT_PORTFOLIO_DATA } from '../data/defaultPortfolio';
 import type { CaseStudy, PortfolioData, ProfileData, Testimonial } from '../types/portfolio';
 
-const STORAGE_KEY = 'obatech_portfolio_v3';
+const STORAGE_KEY = 'obatech_portfolio_v5';
 
 function mergeWithDefaults(parsed: Partial<PortfolioData>): PortfolioData {
   return {

@@ -3,7 +3,7 @@ import type { PortfolioData } from '../types/portfolio';
 export const DEFAULT_PORTFOLIO_DATA: PortfolioData = {
   profile: {
     brandName: 'OBATech',
-    roleTitle: 'Full-Stack, Mobile & WordPress Developer',
+    roleTitle: 'Full-Stack, Mobile, WordPress Developer · Virtual Assistance',
     heroHeadline: 'Reliable web & mobile apps,',
     heroHighlight: 'built from interface to server.',
     heroLead:
@@ -105,10 +105,10 @@ export const DEFAULT_PORTFOLIO_DATA: PortfolioData = {
       id: 'svc-va',
       index: '07',
       discipline: 'va',
-      title: 'Virtual Assistant & Admin Ops',
+      title: 'Google Forms, Data Cleaning & VA Ops',
       description:
-        'Structured inbox triage, multi-time-zone scheduling, travel itineraries, vendor research, and audited spreadsheet reporting.',
-      tools: ['Google Workspace', 'Sheets & Excel', 'Calendly', 'Notion'],
+        'Custom Google Forms with conditional logic and automated Sheets capture, thorough data cleaning and deduplication, plus inbox, calendar, and research support.',
+      tools: ['Google Forms', 'Data Cleaning', 'Google Sheets', 'Excel', 'Notion'],
     },
   ],
   caseStudies: [
@@ -363,29 +363,29 @@ export const DEFAULT_PORTFOLIO_DATA: PortfolioData = {
       client: 'ClearPath Logistics',
       industry: 'Freight & Supply Chain',
       discipline: 'va',
-      categoryLabel: 'Data Entry, Spreadsheets & Research',
+      categoryLabel: 'Google Forms, Data Cleaning & Research',
       year: '2025',
       duration: '6 Weeks',
-      role: 'Research & Operations VA',
-      tagline: 'Audited supplier database, pricing workbook, and market comparison research.',
+      role: 'Data Cleaning & Operations VA',
+      tagline: 'Google Forms vendor intake, cleaned supplier database, and pricing workbook.',
       summary:
-        'Consolidated scattered vendor quotes, contact sheets, and compliance dates into a single verified spreadsheet system supporting procurement decisions.',
+        'Built structured Google Forms intake workflows and consolidated scattered vendor quotes, contact sheets, and compliance dates into one cleaned, verified spreadsheet system.',
       challenge:
         'Operations relied on five outdated spreadsheets with duplicate supplier names, missing rate updates, and inconsistent currency formatting—turning routine quoting into a multi-hour bottleneck.',
       approach: [
-        'Standardized and deduplicated 140+ vendor records, cross-checking email domains, lead times, and regional service coverage.',
-        'Structured a clean master workbook using dropdown validation, conditional renewal flags, and summary lookup tabs for instant side-by-side comparisons.',
-        'Compiled a 10-page market research brief summarizing twelve vetted alternative carriers with transparent pricing ranges and SLA notes.',
+        'Performed full data cleaning and deduplication across 140+ vendor records—normalizing formats, removing errors, and cross-checking email domains and service coverage.',
+        'Built validated Google Forms for ongoing supplier quote submissions and onboarding so clean responses flow automatically into the master sheet.',
+        'Structured the workbook with dropdown validation, conditional renewal flags, and summary lookup tabs alongside a 10-page market research brief.',
       ],
       deliverables: [
+        'Google Forms Vendor Intake & Onboarding Setup',
         'Cleaned 140-Row Master Vendor Database',
         'Automated Rate & Renewal Tracking Workbook',
-        'Regional Carrier Research Brief (12 Options)',
-        'Data Entry SOP & Maintenance Checklist',
+        'Data Cleaning SOP & Maintenance Checklist',
       ],
-      tools: ['Google Sheets', 'Microsoft Excel', 'Airtable', 'Web Research'],
+      tools: ['Google Forms', 'Data Cleaning', 'Google Sheets', 'Microsoft Excel', 'Web Research'],
       outcomes: [
-        { value: '140+', label: 'Supplier records verified & standardized' },
+        { value: '140+', label: 'Supplier records cleaned & standardized' },
         { value: '99.4%', label: 'Spot-check accuracy across rate entries' },
         { value: '-65%', label: 'Time spent preparing weekly vendor quotes' },
       ],

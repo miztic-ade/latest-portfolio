@@ -215,8 +215,8 @@ function DataResearchVisual() {
     <div className="relative flex h-full w-full flex-col justify-between bg-[#0E1420] p-6 sm:p-7 select-none overflow-hidden">
       <div className="flex h-full flex-col rounded-xl bg-[#131C2E] p-4 border border-slate-400/12">
         <div className="flex items-center justify-between border-b border-slate-400/12 pb-2.5">
-          <span className="text-xs font-medium text-slate-200">Master Vendor Workbook</span>
-          <span className="font-mono-num text-[10px] text-blue-300">140 Rows · 99.4% Audited</span>
+          <span className="text-xs font-medium text-slate-200">Google Forms → Clean Sheet</span>
+          <span className="font-mono-num text-[10px] text-blue-300">140 Rows · 99.4% Cleaned</span>
         </div>
 
         <div className="mt-2.5 grid grid-cols-12 gap-2 px-2 pb-1.5 text-[9px] font-mono-num text-slate-500 border-b border-slate-400/10">
