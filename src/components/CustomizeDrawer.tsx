@@ -1,6 +1,6 @@
 import { ImagePlus, Plus, RotateCcw, Trash2, X } from 'lucide-react';
-import { ChangeEvent, useEffect, useState } from 'react';
-import {
+import { type ChangeEvent, useEffect, useState } from 'react';
+import type {
   CaseStudy,
   Discipline,
   MockupVariant,

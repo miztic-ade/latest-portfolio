@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { CaseStudy } from '../types/portfolio';
+import type { CaseStudy } from '../types/portfolio';
 
 interface ProjectMockupProps {
   study: CaseStudy;

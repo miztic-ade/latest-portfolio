@@ -8,8 +8,8 @@ import {
   Mail,
   Send,
 } from 'lucide-react';
-import { FormEvent, useState } from 'react';
-import { ProfileData } from '../types/portfolio';
+import { type FormEvent, useState } from 'react';
+import type { ProfileData } from '../types/portfolio';
 
 interface ContactSectionProps {
   profile: ProfileData;

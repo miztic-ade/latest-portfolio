@@ -1,6 +1,6 @@
 import { ArrowLeft, ArrowRight, ArrowUpRight, Pencil, X } from 'lucide-react';
 import { useEffect, useRef } from 'react';
-import { CaseStudy } from '../types/portfolio';
+import type { CaseStudy } from '../types/portfolio';
 import { ProjectMockup } from './ProjectMockup';
 
 interface CaseStudyDrawerProps {

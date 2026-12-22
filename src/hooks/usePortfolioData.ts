@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useState } from 'react';
 import { DEFAULT_PORTFOLIO_DATA } from '../data/defaultPortfolio';
-import { CaseStudy, PortfolioData, ProfileData, Testimonial } from '../types/portfolio';
+import type { CaseStudy, PortfolioData, ProfileData, Testimonial } from '../types/portfolio';
 
 const STORAGE_KEY = 'obatech_portfolio_v3';
 

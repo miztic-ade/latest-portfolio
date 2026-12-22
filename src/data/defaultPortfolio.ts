@@ -1,4 +1,4 @@
-import { PortfolioData } from '../types/portfolio';
+import type { PortfolioData } from '../types/portfolio';
 
 export const DEFAULT_PORTFOLIO_DATA: PortfolioData = {
   profile: {
